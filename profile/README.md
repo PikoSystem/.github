@@ -1,32 +1,34 @@
-# PikoSystem: open-source tools for servers, hosting and the web
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PikoSystem/.github/main/profile/banner.png" alt="PikoSystem: open-source tools for Linux servers, VPS hosting, cPanel and web development" width="100%">
+</p>
 
-We run hosting and web services, and we publish the tools we build along the way.
-Everything here is free and open source. Use it, fork it, and send pull requests.
+## Open-source tools for servers, hosting and the web
+
+PikoSystem is the engineering team behind [PikoServer](https://pikoserver.com), [PikoSite](https://pikosite.com) and [PikoLicense](https://pikolicense.com). We run Linux servers, VPS and cPanel hosting every day, and we publish the tools we build for that work under open-source licenses.
+
+## Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**PikoProbe**](https://github.com/PikoSystem/pikoprobe) | Self-hosted network latency monitoring: continuous ping, TCP, DNS and HTTP measurements between your servers, with a live latency matrix and long-term history | Go, ClickHouse, PostgreSQL |
+
+More tools are in progress, starting with a readable Linux VPS benchmark script.
 
 ## What we work on
 
-- **VPS and server tooling**: benchmarks, hardening scripts and setup guides for Linux servers.
-- **Web hosting and cPanel**: WHMCS hooks, cPanel/WHM helpers and migration scripts.
+- **Linux and VPS**: benchmarks, hardening and setup automation for Debian, Ubuntu and AlmaLinux servers.
+- **Web hosting**: cPanel/WHM, WHMCS and LiteSpeed tooling.
 - **Networking**: BGP, ASN and DNS tools for network engineers.
-- **Web development and SEO**: build-time checks for static sites and technical SEO.
+- **Web development and technical SEO**: build-time checks for fast, crawlable static sites.
 
 ## Our services
 
-| Brand | What it does |
+| | |
 |---|---|
 | [PikoServer](https://pikoserver.com) | VPS in Germany and France, web hosting, WordPress hosting and domains |
 | [PikoSite](https://pikosite.com) | Custom website design, e-commerce and app development |
 | [PikoLicense](https://pikolicense.com) | cPanel, Plesk, LiteSpeed and other server software licenses |
 
-## Projects
-
-Our first repositories are on the way. Star or watch this profile to get notified when they go live.
-
 ## Contributing
 
-Issues and pull requests are welcome on every repository. Please read each project's `CONTRIBUTING.md` before opening a pull request.
-
-## Contact
-
-- Website: [pikoserver.com](https://pikoserver.com)
-- Security issues: please report privately through the repository's Security tab, not in public issues.
+Issues and pull requests are welcome on every repository. Read our [contributing guide](https://github.com/PikoSystem/.github/blob/main/CONTRIBUTING.md) first. To report a security problem, follow the [security policy](https://github.com/PikoSystem/.github/blob/main/SECURITY.md) instead of opening a public issue.
