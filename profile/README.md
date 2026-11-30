@@ -11,8 +11,9 @@ PikoSystem is the engineering team behind [PikoServer](https://pikoserver.com), 
 | Project | What it does | Stack |
 |---|---|---|
 | [**PikoProbe**](https://github.com/PikoSystem/pikoprobe) | Self-hosted network latency monitoring: continuous ping, TCP, DNS and HTTP measurements between your servers, with a live latency matrix and long-term history | Go, ClickHouse, PostgreSQL |
+| [**vps-bench**](https://github.com/PikoSystem/vps-bench) | Benchmark the CPU, disk and network speed of any Linux VPS with one command. Readable Bash, uploads nothing. [Docs](https://pikosystem.github.io/vps-bench/) | Bash |
 
-More tools are in progress, starting with a readable Linux VPS benchmark script.
+More tools are in progress, starting with a malware and webshell scanner for Linux web servers.
 
 ## What we work on
 
